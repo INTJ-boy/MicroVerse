@@ -39,20 +39,3 @@ Free to use, always. This project is independent and non-commercial. Questions o
 All Rights Reserved.
 Unauthorized copying, reproduction, modification, redistribution, or commercial use of this project or its source code is prohibited. For permission, licensing, or other inquiries, contact the copyright holder.
 
----
-
-## What's in this build
-
-This is a fully functional MVP of the full MICROVERSE architecture described in the master build prompt. Every module works end to end. Content volume is a genuine, non-fabricated starting slice rather than the full target scale, so the platform can grow honestly over time instead of padding numbers with filler.
-
-Current dataset size (also shown live on the homepage, calculated from the data files themselves):
-
-| Dataset | Count in this build | Long-term target |
-|---|---|---|
-| Worlds | 12 | 100+ |
-| Spaces | 36 | 500+ |
-| Scenarios | 24 | 1000+ |
-| Glossary terms | 105 | 1000+ |
-| Organisms (bacteria/fungi/protozoa/virus/algae) | 250 (50 per kingdom) | 500+ per kingdom |
-| Investigations | 4 | 200+ |
-| Myths tested | 40 | 200+ |
